@@ -3,10 +3,10 @@ package test.java.tests;
 import org.testng.Assert;
 import org.testng.annotations.Test;
 
-import main.java.base.BaseTest;
 import main.java.pages.AdminPage;
 import main.java.pages.DashboardPage;
 import main.java.pages.LoginPage;
+import test.java.base.BaseTest;
 
 public class AdminTest extends BaseTest {
 

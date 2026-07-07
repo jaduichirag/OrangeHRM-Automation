@@ -1,4 +1,4 @@
-package main.java.base;
+package test.java.base;
 
 import java.time.Duration;
 

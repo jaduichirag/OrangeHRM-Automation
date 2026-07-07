@@ -5,7 +5,7 @@ import org.testng.annotations.Test;
 
 import main.java.pages.DashboardPage;
 import main.java.pages.LoginPage;
-import main.java.base.BaseTest;
+import test.java.base.BaseTest;
 
 public class LoginTest extends BaseTest {
 

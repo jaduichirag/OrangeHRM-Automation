@@ -3,7 +3,7 @@ package main.java.pages;
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 
-import main.java.base.BasePage;
+import test.java.base.BasePage;
 
 public class DashboardPage extends BasePage {
 
